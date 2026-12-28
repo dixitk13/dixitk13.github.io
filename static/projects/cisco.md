@@ -17,9 +17,10 @@ images:
   - react
   - redux
   - javascript
+  - python
+  - flask
   - blueprintjs
   - sql
-  - python
 ---
 
 I worked on a Web Application based on Flask, MongoDB, MySQL,

@@ -41,6 +41,11 @@ import terraform from "./terraform.svg";
 import heroku from "./heroku.svg";
 import redis from "./redis.svg";
 import node from "./node.svg";
+import kafka from "./kafka.svg";
+import flink from "./flink.svg";
+import grafana from "./grafana.svg";
+import prometheus from "./prometheus.svg";
+import flask from "./flask.svg";
 
 export const gatsby = gatsbyIcon;
 
@@ -85,4 +90,9 @@ export const Icons = {
   terraform,
   node,
   redis,
+  kafka,
+  flink,
+  grafana,
+  prometheus,
+  flask,
 };

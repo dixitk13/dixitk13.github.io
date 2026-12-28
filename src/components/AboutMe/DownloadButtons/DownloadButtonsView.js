@@ -1,7 +1,7 @@
 import React from "react";
 import styled from "styled-components";
 
-import resume from "../../../../static/misc/Dixit_Keshavbhai_Patel_2025.pdf";
+import resume from "../../../../static/misc/Dixit_Keshavbhai_Patel_2026.pdf";
 import Switch from "../../Switch";
 import { SimpleButton } from "../../../common/SimpleButton";
 

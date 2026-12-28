@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkdixitk13_github_io=self.webpackChunkdixitk13_github_io||[]).push([[94],{3286:function(e,t,i){i.r(t);var a=i(6540),l=i(5048),u=i(684),c=i(7276);t.default=({data:{allMdx:{group:e},site:{siteMetadata:{title:t}}}})=>a.createElement(u.Cc,null,a.createElement(l.T,{title:t}),a.createElement(c.L,{group:e}))}}]);
+//# sourceMappingURL=component---src-pages-tags-js-cd47ffd1e9769ce23c5e.js.map

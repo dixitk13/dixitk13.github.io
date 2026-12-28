@@ -51,6 +51,7 @@
     "reading-time": "^1.5.0",
     "remark-gfm": "^3.0.1",
     "set-value": "^4.1.0",
+    "sharp": "^0.35.6",
     "styled-components": "^6.1.18",
     "styled-theming": "^2.2.0",
     "typography": "^0.16.19"
